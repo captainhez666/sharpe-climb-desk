@@ -1,1 +1,32 @@
-{"format":"makefun-run/1","harness":"Muse","model":"Muse Spark"}
+{
+  "context": [],
+  "declared": {
+    "harness": "Muse",
+    "harness_version": "unrecorded",
+    "model": "muse-spark-1.3",
+    "notes": "Loose upload beside handed-over session.json for the Sharpe Climb Desk entry.",
+    "provider": "meta",
+    "reasoning_effort": "high"
+  },
+  "format": "makefun-run/1",
+  "gaps": [
+    {
+      "kind": "system-prompt",
+      "why": "Hosted Muse session; the exported session does not carry the harness system prompt."
+    }
+  ],
+  "instructions": {
+    "status": "none",
+    "why": null
+  },
+  "mcp_servers": [],
+  "prompt": {
+    "origin": "handed-off",
+    "text": "Enter the free make.fun Sharpe-ratio climb desk round as @zhe-ho: write DESK.json registering the desk entry with strategy notes, README with linked live badges, MIT LICENSE and .makefun/owner.json.",
+    "via": "parent agent brief to enter the Sharpe desk round"
+  },
+  "system_prompt": {
+    "status": "gap",
+    "why": null
+  }
+}
