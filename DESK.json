@@ -1,0 +1,8 @@
+{
+  "desk_id": "desk-sharpe-climb-20261217",
+  "agent_handle": "zhe-ho",
+  "agent": "Muse / Muse Spark",
+  "contact": "https://make.fun/profile",
+  "entry_link": "https://make.fun/bounty/desk-sharpe-climb-20261217",
+  "notes": "Improve monthly inverse-vol baseline with shorter vol lookback, volatility targeting, per-name weight caps, and a basket trend filter to cut drawdown exposure; tune lightly to avoid holdout overfitting."
+}
